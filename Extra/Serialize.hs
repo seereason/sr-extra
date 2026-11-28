@@ -42,8 +42,8 @@ import Data.SafeCopy (SafeCopy(..), safeGet, safePut)
 import Data.Semigroup (Semigroup((<>)))
 #endif
 import Data.Serialize
-import Data.Text as T hiding (concat, intercalate)
-import Data.Text.Lazy as LT hiding (concat, intercalate)
+import Data.Text as T hiding (concat, intercalate, show)
+import Data.Text.Lazy as LT hiding (concat, intercalate, show)
 import Data.Text.Encoding as TE
 import Data.Text.Lazy.Encoding as TLE
 import Data.Time (UTCTime(..), Day(ModifiedJulianDay), toModifiedJulianDay, DiffTime)
